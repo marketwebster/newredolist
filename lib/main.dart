@@ -8,6 +8,7 @@ import 'providers/redo_provider.dart';
 import 'providers/theme_provider.dart';
 import 'widgets/redo_home_page.dart';
 import 'widgets/splash_screen.dart';
+// Importing the necessary packages and files
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
